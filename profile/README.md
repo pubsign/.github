@@ -1,9 +1,9 @@
-# Public Sign (`_pubsign`)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
+  <img alt="Public Sign (_pubsign)" src="./banner-light.png" width="680">
+</picture>
 
-Public Sign (`_pubsign`) is an open, DNS-anchored discovery profile that binds a domain's DNSSEC-protected public signing key (`_pubsign.<domain>`) to a signed JSON policy document at `https://<domain>/.well-known/pubsign`.
+Anchor. Sign. Check. Making sure web records are what they claim to be.
 
-- **Website:** [pubsign.org](https://pubsign.org)
-- **IETF Internet-Draft:** [draft-heggie-pubsign-00](https://datatracker.ietf.org/doc/draft-heggie-pubsign/)
-- **Reference Implementation & Conformance Vectors:** [pubsign/pubsign](https://github.com/pubsign/pubsign)
-- **Licensing:** Apache-2.0 for code, CC0-1.0 for specification and conformance vectors.
-- **Security Contact:** `security@trooth.co`
+Learn more at [https://pubsign.org](https://pubsign.org)
