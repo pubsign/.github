@@ -3,4 +3,5 @@
 
 Anchor. Sign. Check. Making sure web records are what they claim to be.
 
-Learn more at [https://pubsign.org](https://pubsign.org)
+- **Website & Conformance:** [https://pubsign.org](https://pubsign.org)
+- **Remote MCP Server:** `https://mcp.pubsign.org/mcp` (`check_domain`, `get_signed_facts`, `run_conformance_vectors`)
