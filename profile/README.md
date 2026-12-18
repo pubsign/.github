@@ -5,7 +5,7 @@ Anchor. Sign. Check. Open, DNS-anchored HTTP signing for web publishers and AI a
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.pubsign%2Fpubsign-297a3a)](https://registry.modelcontextprotocol.io/v0/servers?search=pubsign)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/pubsign/pubsign/badge)](https://scorecard.dev/viewer/?uri=github.com/pubsign/pubsign)
-[![IETF Draft](https://img.shields.io/badge/IETF-draft--heggie--pubsign--00-141413)](https://datatracker.ietf.org/doc/draft-heggie-pubsign/)
+[![IETF Draft](https://img.shields.io/badge/IETF-draft--heggie--pubsign--01-141413)](https://datatracker.ietf.org/doc/draft-heggie-pubsign/)
 
 - **Docs & Quickstart:** [docs.pubsign.org](https://docs.pubsign.org/) ([MCP](https://docs.pubsign.org/mcp), [SDKs](https://docs.pubsign.org/sdks), [REST API](https://docs.pubsign.org/api), [Platforms](https://docs.pubsign.org/platforms))
 - **Spec & Conformance:** [pubsign.org](https://pubsign.org/) (`10/10` Golden Vectors, CC0-1.0, [JSON Schema](https://pubsign.org/schemas/pubsign-v1.json))
