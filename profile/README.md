@@ -23,4 +23,4 @@ claude mcp add --transport http pubsign https://mcp.pubsign.org/mcp
 - **Go:** [`pubsign/pubsign-go`](https://pkg.go.dev/github.com/pubsign/pubsign-go) (`go get github.com/pubsign/pubsign-go@v0.2.1`)
 - **PHP:** [`pubsign/pubsign-php`](https://packagist.org/packages/pubsign/pubsign) (`composer require pubsign/pubsign`)
 - **Rust:** [`pubsign/pubsign-rs`](https://crates.io/crates/pubsign-rs) (`cargo add pubsign-rs`)
-- **Java:** [`pubsign/pubsign-java`](https://github.com/pubsign/pubsign-java)
+- **Java:** [`pubsign/pubsign-java`](https://central.sonatype.com/artifact/org.pubsign/pubsign) (`org.pubsign:pubsign:0.2.1`)
