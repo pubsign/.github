@@ -17,10 +17,14 @@ Anchor. Sign. Check. Open, DNS-anchored HTTP signing for web publishers and AI a
 claude mcp add --transport http pubsign https://mcp.pubsign.org/mcp
 ```
 
-### Official SDKs (`v0.2.1`, 10/10 Conformance Vectors)
+### Official SDKs (`v1.1.0`, 10/10 Conformance Vectors)
 - **JavaScript / TypeScript:** [`pubsign/pubsign`](https://github.com/pubsign/pubsign) (`npm install pubsign`)
 - **Python:** [`pubsign/pubsign-py`](https://github.com/pubsign/pubsign-py) (`pip install pubsign`)
-- **Go:** [`pubsign/pubsign-go`](https://pkg.go.dev/github.com/pubsign/pubsign-go) (`go get github.com/pubsign/pubsign-go@v0.2.1`)
+- **Go:** [`pubsign/pubsign-go`](https://pkg.go.dev/github.com/pubsign/pubsign-go) (`go get github.com/pubsign/pubsign-go@v1.1.0`)
 - **PHP:** [`pubsign/pubsign-php`](https://packagist.org/packages/pubsign/pubsign) (`composer require pubsign/pubsign`)
 - **Rust:** [`pubsign/pubsign-rs`](https://crates.io/crates/pubsign-rs) (`cargo add pubsign-rs`)
-- **Java:** [`pubsign/pubsign-java`](https://central.sonatype.com/artifact/org.pubsign/pubsign) (`org.pubsign:pubsign:0.2.1`)
+- **Java:** [`pubsign/pubsign-java`](https://central.sonatype.com/artifact/org.pubsign/pubsign) (`org.pubsign:pubsign:1.1.0`)
+
+## Official Plugin & Error Reference
+- [pubsign/pubsign-plugin](https://github.com/pubsign/pubsign-plugin): Official Claude, ChatGPT, Codex, and Cursor plugin (`v1.1.0`) powered by `https://mcp.pubsign.org/mcp`.
+- [Error Codes](https://docs.pubsign.org/errors) | [Versioning & Compatibility](https://docs.pubsign.org/versioning)
