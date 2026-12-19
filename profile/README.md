@@ -28,3 +28,6 @@ claude mcp add --transport http pubsign https://mcp.pubsign.org/mcp
 ## Official Plugin & Error Reference
 - [pubsign/pubsign-plugin](https://github.com/pubsign/pubsign-plugin): Official Claude, ChatGPT, Codex, and Cursor plugin (`v1.1.0`) powered by `https://mcp.pubsign.org/mcp`.
 - [Error Codes](https://docs.pubsign.org/errors) | [Versioning & Compatibility](https://docs.pubsign.org/versioning)
+
+- **Live in Claude Directory:** Search **Pubsign** in Claude Code, Cowork, or Claude apps (`pubsign/pubsign-plugin`)
+- **CLI Quick Check:** `npx pubsign check pubsign.org` | `npx pubsign dev`
